@@ -1,0 +1,16 @@
+[package]
+name = "dump2ufs"
+version = "0.1.0"
+edition = "2021"
+description = "Convert a PS5 game directory to a UFS2 .ffpkg image"
+
+[[bin]]
+name = "dump2ufs"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive", "env"] }
+anyhow = "1"
+serde_json = "1"
+walkdir = "2"
+ufs2-rs = { git = "https://github.com/Twice6804/ufs2-rs" }
