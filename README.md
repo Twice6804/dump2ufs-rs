@@ -15,19 +15,23 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 On Windows, download and run the installer from [rustup.rs](https://rustup.rs).
 
-**2. Build:**
+**2. Install directly from GitHub:**
+
+```sh
+cargo install --git https://github.com/Twice6804/dump2ufs-rs
+```
+
+This compiles and places the binary in `~/.cargo/bin/`, which is already on your PATH if you installed Rust via rustup.
+
+**Or build manually:**
 
 ```sh
 cargo build --release
 # binary at target/release/dump2ufs
-```
 
-**3. (Optional) add to PATH:**
-
-```sh
+# (Optional) add to PATH:
 # Linux / macOS
 sudo cp target/release/dump2ufs /usr/local/bin/
-
 # Windows — copy dump2ufs.exe to any directory already on your PATH
 ```
 
